@@ -1,0 +1,7 @@
+patient_chronic_condition,Cancelled,Completed,No-Show,eligible_appointments,no_show_rate
+Asthma,722,6856,1520,9098,16.71
+Diabetes,715,6874,1421,9010,15.77
+Heart Disease,750,6911,1494,9155,16.32
+Hypertension,690,6993,1417,9100,15.57
+Hypothyroidism,680,7047,1418,9145,15.51
+None,2236,20594,4314,27144,15.89

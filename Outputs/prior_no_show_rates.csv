@@ -1,0 +1,4 @@
+prior_no_show_group,Cancelled,Completed,No-Show,eligible_appointments,no_show_rate
+0 prior no-shows,5027.0,48438.0,9549.0,63014.0,15.15
+1 prior no-show,,,,,
+2+ prior no-shows,93.0,731.0,312.0,1136.0,27.46

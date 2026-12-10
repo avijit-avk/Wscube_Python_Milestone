@@ -1,0 +1,7 @@
+age_group,Cancelled,Completed,No-Show,eligible_appointments,no_show_rate
+Child (0-12),949,9206,1590,11745,13.54
+Teen (13-18),466,4974,939,6379,14.72
+Young Adult (19-30),778,7442,1797,10017,17.94
+Adult (31-45),1210,11192,2731,15133,18.05
+Middle-aged (46-60),1222,11149,2491,14862,16.76
+Senior (60+),1168,11312,2036,14516,14.03

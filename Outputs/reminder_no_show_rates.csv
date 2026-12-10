@@ -1,0 +1,5 @@
+reminder_type,Cancelled,Completed,No-Show,eligible_appointments,no_show_rate,reduction_vs_no_reminder_points,relative_reduction_pct
+No Reminder,900,6766,3311,10977,30.16,0.0,0.0
+SMS + WhatsApp,1926,19933,3414,25273,13.51,16.65,55.2
+SMS + WhatsApp + Call,1788,17591,2496,21875,11.41,18.75,62.2
+SMS Only,1179,10985,2363,14527,16.27,13.89,46.1

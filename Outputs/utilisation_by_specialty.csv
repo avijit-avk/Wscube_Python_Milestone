@@ -1,0 +1,15 @@
+specialty,average_utilisation,median_utilisation,completed_appointments
+Gastroenterology,77.26,77.75,1972
+Endocrinology,77.15,77.7,1504
+Cardiology,76.81,76.9,3507
+Gynaecology,76.8,77.1,3134
+Paediatrics,76.66,76.5,4900
+Neurology,76.63,76.6,3899
+General Physician,76.59,76.4,14981
+Urology,76.44,77.0,1729
+Orthopaedics,76.43,76.5,4189
+Dermatology,76.42,76.3,5347
+Pulmonology,76.35,75.9,1961
+ENT,76.33,76.1,3845
+Ophthalmology,76.19,76.3,2349
+Psychiatry,76.18,76.3,1958

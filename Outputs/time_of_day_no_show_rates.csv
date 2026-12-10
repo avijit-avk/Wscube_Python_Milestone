@@ -1,0 +1,4 @@
+time_of_day,Cancelled,Completed,No-Show,eligible_appointments,no_show_rate
+Morning,2794,27287,4787,34868,13.73
+Afternoon,1837,17270,4124,23231,17.75
+Evening,1162,10718,2673,14553,18.37

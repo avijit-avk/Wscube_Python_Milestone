@@ -1,0 +1,15 @@
+specialty,average_wait,median_wait,completed_appointments
+Ophthalmology,12.02,8.0,2349
+Urology,11.91,8.0,1729
+Dermatology,11.77,8.0,5347
+Orthopaedics,11.7,8.0,4189
+Neurology,11.64,8.0,3899
+Gynaecology,11.62,8.0,3134
+Cardiology,11.59,8.0,3507
+General Physician,11.53,8.0,14981
+Endocrinology,11.46,8.0,1504
+Gastroenterology,11.39,8.0,1972
+Pulmonology,11.39,8.0,1961
+Psychiatry,11.34,8.0,1958
+ENT,11.3,8.0,3845
+Paediatrics,11.18,7.0,4900

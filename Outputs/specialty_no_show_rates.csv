@@ -1,0 +1,15 @@
+specialty,Cancelled,Completed,No-Show,eligible_appointments,no_show_rate
+Psychiatry,231,1958,711,2900,24.52
+Dermatology,611,5347,1608,7566,21.25
+ENT,378,3845,988,5211,18.96
+Endocrinology,165,1504,355,2024,17.54
+Ophthalmology,251,2349,503,3103,16.21
+General Physician,1624,14981,3049,19654,15.51
+Pulmonology,194,1961,394,2549,15.46
+Orthopaedics,420,4189,810,5419,14.95
+Gastroenterology,178,1972,377,2527,14.92
+Urology,173,1729,320,2222,14.4
+Gynaecology,288,3134,569,3991,14.26
+Cardiology,348,3507,629,4484,14.03
+Paediatrics,529,4900,756,6185,12.22
+Neurology,403,3899,515,4817,10.69
