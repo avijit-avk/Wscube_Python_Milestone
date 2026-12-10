@@ -8,6 +8,8 @@ Each row in the fact dataset represents one appointment. The doctor dimension is
 
 ## Project objectives
 
+The dataset contains 75,000 appointments, including 72,652 appointments with final outcomes and 55,275 completed appointments.
+
 The analysis covers:
 
 - Monthly, quarterly, and yearly appointment trends.
@@ -82,10 +84,16 @@ The analysis covers:
 
 - `data/` — source datasets and data dictionary.
 
-- `outputs/` — exported summary tables and audit documentation.
+- `outputs/` — exported CSV summary tables from the analysis.
 
 - `README.md` — project documentation.
 
 ## Running the notebook
 
-Use Python 3.15 with the installed packages `pandas`, `numpy`, `matplotlib`, `seaborn`, `jupyter`, `ipykernel`, and `openpyxl`. Open the notebook in VS Code, select the `Python 3.15 (Global)` kernel, and run all cells from the beginning.
+The notebook was tested with Python 3.15 and the following packages:
+
+`pandas`, `numpy`, `matplotlib`, `seaborn`, `jupyter`, `ipykernel`, and `openpyxl`.
+
+The notebook uses portable relative paths. Keep the repository structure unchanged, with the notebook inside `notebooks/` and the datasets inside `data/`.
+
+Open the notebook in VS Code, select a Python environment with the required packages, and run all cells from the beginning.
